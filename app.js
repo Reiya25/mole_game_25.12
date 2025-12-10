@@ -6,7 +6,7 @@ const score = document.querySelector("#score");
 let timeId = null;
 let hitPosition;
 let result = 0;
-let currentTime = 10;
+let currentTime = 30;
 
 // 랜덤 배치
 function randomSquare() {
